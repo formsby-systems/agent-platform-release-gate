@@ -19,7 +19,7 @@ I run a private platform where AI coding agents write small patches under rules 
 | 04:37 | `86b45343` | Full suite: **1,756 tests, new failures 0**. |
 | 04:37 | `86b45343` | Pushed to GitHub. |
 
-A block is a recorded verdict, not a proven defect. Across the platform so far there have been 87 block verdicts and 16 approvals since Dec 5 (repeat verdicts on one candidate count separately). The commits themselves are in a private repository, so hashes here cannot be checked by you; the point is the shape of the process.
+A block is a recorded verdict, not a proven defect. **As of Dec 9 2026:** 15 gated pushes to GitHub since Dec 5, 87 block verdicts and 16 approvals (repeat verdicts on one candidate count separately, and approvals and pushes are counted separately). The suite behind the gate runs about 1,750 to 2,060 tests. The commits themselves are in a private repository, so hashes here cannot be checked by you; the point is the shape of the process.
 
 ## 2. The gate: fail only on new failures
 
@@ -38,7 +38,7 @@ python3 -m tools.suitecheck --root demo --known demo/known_failures.txt
 # known 1, now 1, new 0                    -> exit 0
 ```
 
-Then add a failing test to `demo/tests/test_demo.py` and run it again: the new failure is named and the exit code is 1.
+(`--update` rewrites `demo/known_failures.txt`; `git checkout demo/known_failures.txt` resets it.) Then add a failing test to `demo/tests/test_demo.py` and run it again: the new failure is named and the exit code is 1.
 
 ## What this leaves out, and why
 The release script itself, the reviewer prompts, the spend caps and the rest of the platform are private. The baseline in the real platform is about 60 known failures tied to private modules and this laptop's environment; it is a visible list, not a hidden red suite. `failing_ids`, `completed` and `compare` are unchanged from the private tool; `main()` was adapted to take `--root` and `--known` and to use the current Python.
