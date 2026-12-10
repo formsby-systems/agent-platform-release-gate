@@ -19,7 +19,7 @@ I run a private platform where AI coding agents write small patches under rules 
 | 04:37 | `86b45343` | Full suite: **1,756 tests, new failures 0**. |
 | 04:37 | `86b45343` | Pushed to GitHub. |
 
-A block is a recorded verdict, not a proven defect. **As of Dec 9 2026:** 15 gated pushes to GitHub since Dec 5, 87 block verdicts and 16 approvals (repeat verdicts on one candidate count separately, and approvals and pushes are counted separately). The suite behind the gate runs about 1,750 to 2,060 tests. The commits themselves are in a private repository, so hashes here cannot be checked by you; the point is the shape of the process.
+A block is a recorded verdict, not a proven defect. **As of Dec 9 2026:** 16 gated pushes to GitHub since Dec 5, 87 block verdicts and 17 approvals (repeat verdicts on one candidate count separately, and approvals and pushes are counted separately). The suite behind the gate runs about 1,750 to 2,060 tests. The commits themselves are in a private repository, so hashes here cannot be checked by you; the point is the shape of the process.
 
 ## 2. The gate: fail only on new failures
 
